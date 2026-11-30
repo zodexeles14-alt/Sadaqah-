@@ -1,0 +1,5 @@
+com\zodexele\sadaqah\SadaqahApplication.class
+com\zodexele\sadaqah\RegisterRequest.class
+com\zodexele\sadaqah\usercontrollerMain.class
+com\zodexele\sadaqah\donorRepository.class
+com\zodexele\sadaqah\donorInfor.class
